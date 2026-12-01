@@ -176,7 +176,7 @@ async def to_code(config):
     cg.add_library("matthias-bs/BresserWeatherSensorReceiver", "0.37.0")
     cg.add_library("jgromes/RadioLib", "7.4.0")
     cg.add_library("vshymanskyy/Preferences", "2.2.2")
-    cg.add_library("bblanchon/ArduinoJson", "7.4.2")
+    cg.add_library("bblanchon/ArduinoJson", "7.4.3")
     # The Preferences library stores its data with LittleFS (framework-bundled library on
     # ESP8266). Not listed in its manifest, so it must be requested explicitly.
     cg.add_library("LittleFS", None)
